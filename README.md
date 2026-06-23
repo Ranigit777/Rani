@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-🎓 Passionate about Data Analytics, Cybersecurity, and Software Development
+🎓 Passionate about Data Analytics, Frontend-Developer, and Software Development
 
 💻 Skilled in Python, SQL, React, and Network Security
 
