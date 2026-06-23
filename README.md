@@ -1,6 +1,6 @@
 # Rani
 
-<h1 align="center">Hi 👋, I'm Rani Gowda</h1>
+<h1 align="center">Hi 👋, I'm Rani</h1>
 <h3 align="center">Data Analyst | Python Developer | Frontend-Developer</h3>
 
 <p align="center">
