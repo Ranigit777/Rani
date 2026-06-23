@@ -1,7 +1,7 @@
 # Rani
 
 <h1 align="center">Hi 👋, I'm Rani Gowda</h1>
-<h3 align="center">Data Analyst | Python Developer | Cybersecurity Enthusiast</h3>
+<h3 align="center">Data Analyst | Python Developer | Frontend-Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ranigit777&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
